@@ -1472,9 +1472,22 @@ h3 {
 .contact-detail {
   display: flex;
   align-items: center;
-  gap: 13px;
+  flex-wrap: wrap;
+  gap: 13px 26px;
   padding-top: 21px;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.contact-link {
+  color: var(--lime);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(217, 243, 106, 0.4);
+  transition: border-color 0.2s ease;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  border-bottom-color: var(--lime);
 }
 
 .contact-detail-icon {
@@ -1645,6 +1658,19 @@ h3 {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   color: #8d9999;
   font-size: 9px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  color: #b3bfbf;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(179, 191, 191, 0.3);
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: var(--lime);
+  border-bottom-color: var(--lime);
 }
 
 @media (max-width: 1020px) {
